@@ -1,3 +1,5 @@
+ **⚠️ WARNING — PROVIDED AS-IS**  
+> **TierShift is provided as-is, without warranty or guarantee. No one is asked or expected to use it. Use is entirely optional and at your own risk.**
 # TierShift
 
 TierShift is a Windows storage management tool for storage tiering, safe application relocation, NTFS junction management, portable state capsules, and folder attribution.
